@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cricket Registration Form</title>
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#141e30,#243b55);
+    padding:20px;
+}
+
+form{
+    width:500px;
+    background:rgba(255,255,255,0.95);
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.3);
+}
+
+h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#243b55;
+    font-size:28px;
+}
+
+label{
+    font-weight:600;
+    color:#333;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-top:6px;
+    border:2px solid #e0e0e0;
+    border-radius:10px;
+    font-size:15px;
+    transition:0.3s;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="date"]:focus,
+select:focus,
+textarea:focus{
+    border-color:#4f46e5;
+    outline:none;
+    box-shadow:0 0 10px rgba(79,70,229,0.2);
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    transform:scale(1.2);
+    margin-right:5px;
+}
+
+textarea{
+    resize:none;
+}
+
+input[type="file"]{
+    width:100%;
+    padding:10px;
+    border:2px dashed #4f46e5;
+    border-radius:10px;
+}
+
+input[type="submit"]{
+    width:100%;
+    padding:14px;
+    margin-top:10px;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(135deg,#4f46e5,#7c3aed);
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+input[type="submit"]:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(79,70,229,0.4);
+}
+
+input::placeholder,
+textarea::placeholder{
+    color:#999;
+}
+    </style>
+</head>
+<body>
+
+<form>
+    <h2>🏏 Cricket Registration Form</h2>
+
+    <label>Player Name</label><br>
+    <input type="text" placeholder="Enter Name">
+    <br><br>
+
+    <label>Age</label><br>
+    <input type="number" placeholder="Enter Age">
+    <br><br>
+
+    <label>Mobile Number</label><br>
+    <input type="tel" placeholder="Enter Mobile Number">
+    <br><br>
+
+    <label>Email</label><br>
+    <input type="email" placeholder="Enter Email">
+    <br><br>
+
+    <label>Team Name</label><br>
+    <input type="text" placeholder="Enter Team Name">
+    <br><br>
+
+    <label>Jersey Number</label><br>
+    <input type="number" placeholder="Enter Jersey Number">
+    <br><br>
+
+    <label>Date of Birth</label><br>
+    <input type="date">
+    <br><br>
+
+    <label>Player Role</label><br>
+
+    <input type="radio" name="role">
+    <label>Batsman</label>
+
+    <input type="radio" name="role">
+    <label>Bowler</label>
+
+    <input type="radio" name="role">
+    <label>All Rounder</label>
+
+    <input type="radio" name="role">
+    <label>Wicket Keeper</label>
+
+    <br><br>
+
+    <label>Skills</label><br>
+
+    <input type="checkbox">
+    <label>Batting</label>
+
+    <input type="checkbox">
+    <label>Bowling</label>
+
+    <input type="checkbox">
+    <label>Fielding</label>
+
+    <input type="checkbox">
+    <label>Keeping</label>
+
+    <br><br>
+
+    <label>Batting Style</label><br>
+    <select>
+        <option>Select</option>
+        <option>Right Handed</option>
+        <option>Left Handed</option>
+    </select>
+
+    <br><br>
+
+    <label>Bowling Style</label><br>
+    <select>
+        <option>Select</option>
+        <option>Fast</option>
+        <option>Medium Pace</option>
+        <option>Off Spin</option>
+        <option>Leg Spin</option>
+    </select>
+
+    <br><br>
+
+    <label>Experience</label><br>
+    <textarea rows="4" cols="30"></textarea>
+
+    <br><br>
+
+    <label>Upload Photo</label><br>
+    <input type="file">
+
+    <br><br>
+
+    <input type="submit" value="Register">
+
+</form>
+
+</body>
+</html>
